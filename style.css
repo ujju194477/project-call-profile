@@ -1,0 +1,185 @@
+
+*{
+  margin: 0%;
+  padding: 0%;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.card-profile img{
+  width: 60px;
+  height: 60px;
+  border-radius: 70%;
+  object-fit: cover;
+}
+
+.card{
+  width: 30%;
+  height: 225px;
+  background-color:white;
+  border-radius: 20px;
+  margin-top: 15%;
+    margin-left: 36%;
+    position:absolute;
+    box-shadow: 5px 5px 5px 5px;
+    
+}
+
+.card-profile{
+  padding-top: 16px;
+    padding-left: 22px;
+}
+
+.name{
+  font-size: 15px;
+}
+
+.info{
+  padding-left: 22px;
+  line-height: 31px;
+}
+
+.Message{
+  width: 75px;
+  color: black;
+  border: none;
+  height: 20px;
+    border-radius: 20px;
+    position: relative;
+    top: -44px;
+}
+
+.call{
+  width: 46px;
+  background-color: black;
+  color: white;
+  border: none;
+  position: relative;
+  top: -44px;
+    height: 20px;
+    border-radius: 20px;
+
+}
+
+.detail{
+  padding-left: 70%;
+    position: relative;
+    top: -60px;
+
+}
+
+.button{
+  margin-left: 30%;
+    position: relative;
+    top: 200px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.plus{
+  width: 23px;
+    border-radius: 50px;
+    height: 23px;
+    border: none;
+    box-shadow: 0.5px 0.5px 0.5px 0.5px;
+     font-weight: bold;
+}
+
+.arrow-up{
+  width: 23px;
+    border-radius: 50px;
+    height: 23px;
+    border: none;
+    box-shadow: 0.5px 0.5px 0.5px 0.5px;
+     font-weight: bold;
+}
+
+.arrow-down{
+  width: 23px;
+    border-radius: 50px;
+    height: 23px;
+    border: none;
+    box-shadow: 0.5px 0.5px 0.5px 0.5px;
+    font-weight: bold;
+}
+
+.circle{
+  margin-left: 70%;
+    top: 115px;
+    position: relative;
+    display: flex;
+    gap: 8px;
+    flex-direction: column;
+}
+
+.circle1{
+  background-color: black;
+  height: 15px;
+    width: 15px;
+    border-radius: 50px;
+}
+
+.circle2{
+  background-color: purple;
+  height:15px;
+  width: 15px;
+  border-radius: 50px;
+}
+
+.circle3{
+  background-color: orange;
+  height:15px;
+  width: 15px;
+  border-radius: 50px;
+}
+.circle4{
+  background-color: rgb(9, 81, 65);
+  height:15px;
+  width: 15px;
+  border-radius: 50px;
+}
+
+.form-container{
+  visibility: hidden;
+ display: flex;
+    flex-direction: column;
+    width: 290px;
+    margin-left: 40px;
+    margin-top: -76px;
+    background-color: whitesmoke;
+    height: 375px;
+    border-radius: 20px;
+    font-size: 12px;
+    position: relative;
+    left: 277px;
+  
+}
+
+.form{
+  position: relative;
+    left: 10px;
+    font-size: 20px;
+    line-height: 32px;
+}
+
+
+.submit{
+  background-color: black;
+}
+
+.action-btns{
+  width: 92%;
+  height: 20px;
+  border-radius: 20px;
+  border: none;
+  color: white;
+}
+
+.close-button{
+  background-color: red;
+  position: relative;
+    top: 2px;
+    left: 11px;
+    
+}
