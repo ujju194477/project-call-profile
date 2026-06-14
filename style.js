@@ -27,6 +27,9 @@ const hometownInput=form.querySelector(
      "input[placeholder='Quick appoinment note']"
  );
 
+  const purposeInputdffd=form.querySelector(
+     "input[placeholder='Quick appoinment note']"
+ );
  const categoryradio=form.querySelectorAll(
      "input[name='Category']"
 );
