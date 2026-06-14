@@ -24,10 +24,10 @@ const hometownInput=form.querySelector(
  );
 
  const purposeInput=form.querySelector(
-     "input[ placeholder='Quick appoinment note']"
+     "input[placeholder='Quick appoinment note']"
  );
 
- const categoryradio=form.querySelector(
+ const categoryradio=form.querySelectorAll(
      "input[name='Category']"
 );
 
@@ -72,4 +72,44 @@ if(!selected){
  return;
  }
 
-})
+
+ function saveToLocalStorage(obj){
+    if(localStorage.getItem("tasks")===null){
+     let oldTasks=[];
+     oldTasks.push(obj);
+    localStorage.setItem("tasks",JSON.stringify(oldTasks));
+
+    }else{
+        let oldTasks=localStorage.getItem("tasks");
+        oldTasks=JSON.parse(oldTasks);
+        oldTasks.push(obj);
+        localStorage.setItem("tasks",JSON.stringify(oldTasks));
+        
+    }
+
+
+    
+}
+
+
+ saveToLocalStorage({
+        imageurl,
+        fullname,
+        hometown,
+        purpose,
+        selected,
+    });
+
+    form.reset();
+    
+
+});
+
+
+
+
+    
+
+
+
+
